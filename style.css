@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.topbar{
+    background: black;
+    padding: 10px;
+}
+.topbar a{
+    color: orange;
+    font-size: 15px;
+}
+
+/* About Section */
+.about-fragrance{
+    background:#fdfaf7;
+    overflow:hidden;
+}
+
+.section-badge{
+    display:inline-block;
+    background:#d4af37;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:15px;
+    letter-spacing:1px;
+}
+
+.about-title{
+    font-size:2.8rem;
+    font-weight:700;
+    color:#222;
+    margin-bottom:25px;
+    line-height:1.2;
+}
+
+.about-text{
+    font-size:1.05rem;
+    color:#555;
+    line-height:1.9;
+    margin-bottom:20px;
+}
+
+.image-wrapper{
+    position:relative;
+}
+
+.fragrance-img{
+    width:100%;
+    max-width:550px;
+    transition:0.5s ease;
+}
+
+.fragrance-img:hover{
+    transform:scale(1.05);
+}
+
+/* Animations */
+.fade-in-left{
+    animation:slideLeft 1.2s ease forwards;
+}
+
+.fade-in-right{
+    animation:slideRight 1.2s ease forwards;
+}
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-60px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(60px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 991px){
+    .about-title{
+        font-size:2.2rem;
+        text-align:center;
+    }
+
+    .about-text{
+        text-align:center;
+    }
+
+    .section-badge{
+        display:table;
+        margin:0 auto 15px;
+    }
+}
+
+@media (max-width: 576px){
+    .about-title{
+        font-size:1.8rem;
+    }
+
+    .about-text{
+        font-size:0.95rem;
+    }
+}
+    
